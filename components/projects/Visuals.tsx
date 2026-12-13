@@ -27,9 +27,6 @@ const THUMB_SHAPE: Record<string, ShapeName> = {
   seismora: "clover",
   "the-knight": "softBurst",
   "genrise-tech": "burst",
-  ratira: "circle",
-  "data-in-answers-out": "sunny",
-  "rgu-exam-dispatch": "gem",
   "last-runner": "clover",
   "tedx-website": "softBurst",
 };
@@ -99,34 +96,6 @@ function Emblem({ slug }: { slug: string }) {
           <path d="M24 38V26M24 26l-6 6M24 26l6 6" fill="none" stroke="var(--g-yellow)" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
       );
-    case "ratira":
-      return (
-        <svg viewBox="0 0 48 48" width="52" height="52" aria-hidden>
-          <circle cx="19" cy="17" r="7" fill="currentColor" />
-          <path d="M6 40c0-8 6-13 13-13s13 5 13 13" fill="currentColor" />
-          <path d="M34 10h8M34 17h8M34 24h5" stroke="var(--g-yellow)" strokeWidth="3" strokeLinecap="round" />
-        </svg>
-      );
-    case "data-in-answers-out":
-      return (
-        <svg viewBox="0 0 48 48" width="52" height="52" aria-hidden>
-          <line x1="12" y1="14" x2="36" y2="14" stroke="currentColor" strokeWidth="2.5" />
-          <line x1="12" y1="14" x2="24" y2="36" stroke="currentColor" strokeWidth="2.5" />
-          <line x1="36" y1="14" x2="24" y2="36" stroke="currentColor" strokeWidth="2.5" />
-          <circle cx="12" cy="14" r="6" fill="currentColor" />
-          <circle cx="36" cy="14" r="6" fill="var(--g-blue)" />
-          <circle cx="24" cy="36" r="6" fill="var(--g-red)" />
-        </svg>
-      );
-    case "rgu-exam-dispatch":
-      return (
-        <svg viewBox="0 0 48 48" width="52" height="52" aria-hidden>
-          <rect x="6" y="12" width="36" height="26" rx="5" fill="currentColor" />
-          <path d="M8 16l16 12 16-12" fill="none" stroke="#fff" strokeWidth="3" strokeLinejoin="round" strokeLinecap="round" />
-          <circle cx="38" cy="12" r="7" fill="var(--g-green)" />
-          <path d="M34.5 12l2.5 2.5 4-5" fill="none" stroke="#fff" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
-        </svg>
-      );
     case "last-runner":
       return (
         <svg viewBox="0 0 48 48" width="52" height="52" aria-hidden>
@@ -170,12 +139,6 @@ export function ProjectVisual({ project }: { project: Project }) {
       );
     case "genrise-tech":
       return <GenriseVisual className={box} />;
-    case "ratira":
-      return <RatiraVisual className={box} />;
-    case "data-in-answers-out":
-      return <PipelineVisual className={box} steps={["data.csv", "Kafka", "Neo4j", "Chatbot"]} />;
-    case "rgu-exam-dispatch":
-      return <DispatchVisual className={box} />;
     case "last-runner":
       return <RunnerVisual className={box} />;
     case "tedx-website":
@@ -341,85 +304,6 @@ function GenriseVisual({ className }: { className: string }) {
       >
         What is slowing your business down?
       </motion.div>
-    </div>
-  );
-}
-
-function RatiraVisual({ className }: { className: string }) {
-  // Illustrative exchange, not real recruiter data.
-  const json = [
-    ["role", '"Backend developer"'],
-    ["experience_years", "2"],
-    ["skills", '["Node.js", "SQL"]'],
-    ["location", '"Coimbatore"'],
-  ];
-  return (
-    <div className={`${className} flex aspect-[16/9] flex-col justify-center gap-3 bg-surface-container p-5 sm:p-8`}>
-      <motion.div {...stepIn} transition={{ ...spring.spatialDefault, delay: 0.1 }} className="ml-auto max-w-[80%] rounded-xl rounded-br-xs bg-primary px-4 py-2.5 text-[15px] text-on-primary">
-        We need a backend developer with two years of Node and SQL, based in Coimbatore.
-      </motion.div>
-      <motion.div {...stepIn} transition={{ ...spring.spatialDefault, delay: 0.6 }} className="max-w-[85%] self-start overflow-hidden rounded-xl rounded-bl-xs bg-[#202124] p-4 font-mono text-[12.5px] leading-[1.7] text-[#e8eaed]">
-        {"{"}
-        {json.map(([k, v]) => (
-          <span key={k} className="block pl-4">
-            <span className="text-[#8ab4f8]">&quot;{k}&quot;</span>: <span className="text-[#fdd663]">{v}</span>,
-          </span>
-        ))}
-        {"}"}
-      </motion.div>
-      <p className="self-start font-mono text-[11px] text-on-surface-variant">Illustrative</p>
-    </div>
-  );
-}
-
-function PipelineVisual({ className, steps }: { className: string; steps: string[] }) {
-  const colors = ["var(--g-yellow)", "var(--g-red)", "var(--g-blue)", "var(--g-green)"];
-  return (
-    <div className={`${className} grid aspect-[16/9] place-items-center bg-[#0b1220] p-5 text-[#e8eaed]`}>
-      <div className="flex w-full max-w-[640px] flex-wrap items-center justify-center gap-y-4">
-        {steps.map((label, i) => (
-          <div key={label} className="flex items-center">
-            <motion.span
-              {...stepIn}
-              transition={{ ...spring.spatialDefault, delay: 0.15 + i * 0.25 }}
-              className="rounded-full border px-4 py-2 font-mono text-[13px]"
-              style={{ borderColor: colors[i % 4], color: colors[i % 4] }}
-            >
-              {label}
-            </motion.span>
-            {i < steps.length - 1 && (
-              <motion.span
-                aria-hidden
-                initial={{ scaleX: 0 }}
-                animate={{ scaleX: 1 }}
-                transition={{ duration: 0.4, delay: 0.3 + i * 0.25 }}
-                className="mx-1 block h-0.5 w-6 origin-left bg-white/30 sm:w-10"
-              />
-            )}
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-}
-
-function DispatchVisual({ className }: { className: string }) {
-  // Illustrative rows, not real candidates.
-  const rows = [
-    ["Candidate 001", "Credentials sent"],
-    ["Candidate 002", "Credentials sent"],
-    ["Candidate 003", "Credentials sent"],
-    ["Candidate 004", "Scheduled"],
-  ];
-  return (
-    <div className={`${className} flex aspect-[16/9] flex-col justify-center gap-2 bg-tint-red p-5 sm:p-8`}>
-      {rows.map(([who, state], i) => (
-        <motion.div key={who} {...stepIn} transition={{ ...spring.spatialDefault, delay: 0.1 + i * 0.2 }} className="flex items-center justify-between rounded-lg bg-surface px-4 py-2.5 text-[14px]">
-          <span className="font-mono text-[13px]">{who}</span>
-          <span className={`rounded-full px-2.5 py-0.5 text-[12px] ${state === "Scheduled" ? "bg-tint-yellow" : "bg-tint-green"}`}>{state}</span>
-        </motion.div>
-      ))}
-      <p className="mt-1 font-mono text-[11px] text-on-surface-variant">Illustrative. Validated on a 113-candidate cohort.</p>
     </div>
   );
 }

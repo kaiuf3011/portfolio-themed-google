@@ -34,7 +34,7 @@ export const about = {
     { value: "10+", label: "Hackathons" },
     { value: "2", label: "SIH projects" },
     { value: "9.04", label: "CGPA" },
-    { value: "11", label: "Featured builds" },
+    { value: "8", label: "Featured builds" },
   ],
   education: {
     degree: "B.E. Computer Science & Engineering (AI & ML)",
@@ -203,118 +203,6 @@ export const projects: Project[] = [
       },
     ],
     cta: "Explore architecture",
-    links: [],
-  },
-  {
-    slug: "ratira",
-    name: "RATIRA",
-    title: "RATIRA — a recruiter chat agent that writes the hiring spec for you",
-    category: "AI agents",
-    color: "blue",
-    status: "Prototype",
-    tags: ["Python", "Gemini API", "Vertex AI Agent Builder", "JSON"],
-    keywords: ["recruit", "recruiter", "recruitment", "hiring", "agent", "agents", "gemini", "vertex", "chat", "json", "ai", "llm", "rathinam"],
-    snippet:
-      "Rathinam AI Technology Intelligent Recruitment Assistant: a chat agent that talks to a recruiter and returns their hiring requirements as structured JSON.",
-    outcome: "A conversation in, a clean hiring requirement out.",
-    facts: [
-      { label: "Status", value: "Prototype" },
-      { label: "Stack", value: "Python, Gemini API, Vertex AI Agent Builder" },
-      { label: "Output", value: "Structured JSON" },
-    ],
-    sections: [
-      {
-        id: "overview",
-        heading: "What it is",
-        body: [
-          "RATIRA is a recruitment assistant for Rathinam. A recruiter describes who they need in plain language, and the agent asks for what is missing and returns the requirements as structured JSON.",
-        ],
-      },
-      {
-        id: "flow",
-        heading: "How a conversation flows",
-        body: ["The agent keeps asking until the spec is complete, then hands over data a hiring system can use."],
-        flow: ["Recruiter describes the role", "Agent asks follow-ups", "Requirements extracted", "Structured JSON"],
-      },
-      {
-        id: "next",
-        heading: "Where it's at",
-        body: ["It runs as a local prototype on the Gemini API, with Vertex AI Agent Builder as the target platform."],
-      },
-    ],
-    cta: "View project",
-    links: [],
-  },
-  {
-    slug: "data-in-answers-out",
-    name: "Data In, Answers Out",
-    title: "Data In, Answers Out — ask a graph questions about your CSV",
-    category: "AI and data",
-    color: "yellow",
-    status: "Hackathon build",
-    badge: "RISE@RST 5",
-    tags: ["Kafka", "Neo4j", "CSV", "Chatbot"],
-    keywords: ["csv", "kafka", "neo4j", "graph", "chatbot", "streaming", "pipeline", "data", "hackathon", "rise", "rst", "ai", "database"],
-    snippet:
-      "A team hackathon build: CSV data streams through Kafka into a Neo4j graph, and a chatbot answers questions over it.",
-    outcome: "Raw CSV rows in, plain-language answers out, with a graph in the middle.",
-    facts: [
-      { label: "Built at", value: "RISE@RST 5" },
-      { label: "Stack", value: "Kafka, Neo4j" },
-      { label: "Type", value: "Team hackathon project" },
-    ],
-    sections: [
-      {
-        id: "flow",
-        heading: "How the data moves",
-        body: ["The pipeline turns flat files into something a chatbot can reason over."],
-        flow: ["CSV", "Kafka stream", "Neo4j graph", "Chatbot"],
-      },
-      {
-        id: "why",
-        heading: "Why a graph",
-        body: [
-          "Rows in a CSV hide the relationships between them. Loading them into Neo4j makes those relationships queryable, so the chatbot can answer questions that span several records.",
-        ],
-      },
-    ],
-    cta: "View project",
-    links: [{ label: "Code", href: "https://github.com/Pravin292/RISE-RST---5" }],
-  },
-  {
-    slug: "rgu-exam-dispatch",
-    name: "RGU Exam Dispatch",
-    title: "RGU Exam Dispatch — exam credentials to every candidate, on schedule",
-    category: "Systems",
-    color: "red",
-    status: "In development",
-    tags: ["Automation", "Scheduling", "Institutional systems", "Case study"],
-    keywords: ["exam", "examination", "dispatch", "credentials", "scheduling", "automation", "university", "rgu", "semester", "system", "platform"],
-    snippet:
-      "The Examination Automation & Dispatch Management System: a platform that sends semester exam credentials and manages scheduling for RGU, tested on a 113-candidate cohort.",
-    outcome: "Semester exam credential dispatch and scheduling, validated against a real cohort of 113 candidates.",
-    facts: [
-      { label: "Status", value: "In development" },
-      { label: "Scope", value: "Credential dispatch and scheduling" },
-      { label: "Validated on", value: "113 candidates" },
-    ],
-    sections: [
-      {
-        id: "overview",
-        heading: "What it is",
-        body: [
-          "A platform for the semester exam cycle at RGU. It dispatches exam credentials to candidates and handles scheduling, replacing a manual process that is easy to get wrong.",
-        ],
-      },
-      {
-        id: "result",
-        heading: "Result",
-        body: [
-          "The system was validated against a 113-candidate cohort and documented in a technical case study, alongside a comparative study placing RGU next to VIT, SRM and Amrita.",
-        ],
-      },
-    ],
-    cta: "View project",
     links: [],
   },
   {
