@@ -59,6 +59,7 @@ export function KnowledgePanel({ compact = false }: { compact?: boolean }) {
 
   const facts = [
     { label: "Studying", value: `${about.education.degree}, ${about.education.school}` },
+    { label: "Now", value: "COO at Genrise Tech, VP of Craft at S4S" },
     { label: "Builds", value: "RAG assistants, AR/VR experiences, Unity games" },
     { label: "Based in", value: site.basedIn },
     { label: "Known for", value: "SIH 2026 Best Performing Team, SIH 2025 national finalist" },

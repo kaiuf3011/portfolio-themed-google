@@ -37,7 +37,7 @@ export function terms(q: string) {
 
 const TAB_WORDS: [RegExp, Tab][] = [
   [/\b(images?|photos?|pictures?|pics|gallery)\b/, "images"],
-  [/\b(journey|timeline|story|route|map)\b/, "journey"],
+  [/\b(journey|timeline|story|route|map|leadership|roles?)\b/, "journey"],
   [/\b(skills?|stack|tech|tools|languages?)\b/, "skills"],
   [/\b(ask|chat|question)\b/, "ask"],
   [/\b(projects?|builds?|portfolio)\b/, "projects"],
@@ -54,7 +54,7 @@ const ANSWERS: [RegExp, AnswerKind][] = [
 
 // Words that route somewhere but shouldn't also filter projects.
 const ROUTING_WORDS = new Set(
-  "image photo picture pic gallery journey timeline story route map skill stack tech tool language ask chat question project build portfolio hire hiring available availability intern internship freelance job resume cv cgpa gpa grade mark contact email e-mail reach message study studie college university degree education work".split(" ").map(stem),
+  "image photo picture pic gallery journey timeline story route map leadership role skill stack tech tool language ask chat question project build portfolio hire hiring available availability intern internship freelance job resume cv cgpa gpa grade mark contact email e-mail reach message study studie college university degree education work".split(" ").map(stem),
 );
 
 export function interpret(raw: string) {
@@ -64,7 +64,9 @@ export function interpret(raw: string) {
   const q = (corrected ? egg.didYouMean! : raw).trim().toLowerCase();
   const playful = !!(egg.id || egg.toy);
 
-  const tab = playful ? undefined : TAB_WORDS.find(([re]) => re.test(q))?.[1];
+  // "Genrise Tech" is a company name, not a request for the Skills tab.
+  const tabQuery = q.replace(/genrise\s+tech/g, "genrise");
+  const tab = playful ? undefined : TAB_WORDS.find(([re]) => re.test(tabQuery))?.[1];
   const answer: AnswerKind | undefined = egg.toy ?? ANSWERS.find(([re]) => re.test(q))?.[1];
   // Eggs and toys aren't real searches: show everything underneath them.
   const filterTerms = playful ? [] : terms(q).filter((t) => !ROUTING_WORDS.has(t));

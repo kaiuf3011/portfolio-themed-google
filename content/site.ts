@@ -8,7 +8,7 @@ export const site = {
   fullName: "Kaiuf M",
   title: "Kaiuf M — Engineer by curiosity",
   description:
-    "Kaiuf M — CSE (AI & ML) student building AI systems, RAG assistants, AR/VR experiences and games.",
+    "Kaiuf M — CSE (AI & ML) student and COO at Genrise Tech, building AI systems, RAG assistants, AR/VR experiences and games.",
   descriptor: "AI / ML engineer & creative technologist",
   email: "mkkaiuf@gmail.com",
   github: "https://github.com/kaiuf3011",
@@ -34,7 +34,7 @@ export const about = {
     { value: "10+", label: "Hackathons" },
     { value: "2", label: "SIH projects" },
     { value: "9.04", label: "CGPA" },
-    { value: "5", label: "Featured builds" },
+    { value: "11", label: "Featured builds" },
   ],
   education: {
     degree: "B.E. Computer Science & Engineering (AI & ML)",
@@ -113,6 +113,50 @@ export const projects: Project[] = [
     links: [],
   },
   {
+    slug: "genrise-tech",
+    name: "Genrise Tech",
+    title: "Genrise Tech — custom websites and AI agents, built around the problem",
+    category: "Company",
+    color: "green",
+    status: "Operating",
+    tags: ["Custom websites", "AI agents", "Automation", "Next.js"],
+    keywords: ["genrise", "company", "startup", "coo", "website", "websites", "web", "agency", "freelance", "client", "clients", "automation", "agents", "ai", "business", "hire"],
+    snippet:
+      "Where Kaiuf is COO: custom professional websites with no templates, plus AI agents and automations, built after understanding what actually hurts the client's business.",
+    outcome: "A small studio that starts with the client's problem, then builds the site, agent or automation that fixes it.",
+    facts: [
+      { label: "Role", value: "COO" },
+      { label: "Offers", value: "Custom websites, AI agents, automation" },
+      { label: "Site", value: "genrisetech.in" },
+    ],
+    sections: [
+      {
+        id: "overview",
+        heading: "What it is",
+        body: [
+          "Genrise Tech builds custom professional websites and AI agents for businesses. Websites are written from scratch rather than adapted from templates, with everything integrated and delivered end to end.",
+        ],
+      },
+      {
+        id: "how",
+        heading: "How it works",
+        body: [
+          "Every engagement starts with the client's pain point: what is slowing the business down, and how could it work better. The build follows from that answer.",
+        ],
+        flow: ["Understand the problem", "Design the fix", "Build and integrate", "Look after it"],
+      },
+      {
+        id: "extras",
+        heading: "Beyond the basics",
+        body: [
+          "Custom work such as 3D models and animation is scoped to the job. AI agents and automations come with ongoing oversight so they keep working after launch.",
+        ],
+      },
+    ],
+    cta: "View company",
+    links: [{ label: "Visit site", href: "https://genrisetech.in" }],
+  },
+  {
     slug: "rgu-ai-assistant",
     name: "RGU AI Assistant",
     title: "RGU AI Assistant — a university assistant that answers, not guesses",
@@ -159,6 +203,118 @@ export const projects: Project[] = [
       },
     ],
     cta: "Explore architecture",
+    links: [],
+  },
+  {
+    slug: "ratira",
+    name: "RATIRA",
+    title: "RATIRA — a recruiter chat agent that writes the hiring spec for you",
+    category: "AI agents",
+    color: "blue",
+    status: "Prototype",
+    tags: ["Python", "Gemini API", "Vertex AI Agent Builder", "JSON"],
+    keywords: ["recruit", "recruiter", "recruitment", "hiring", "agent", "agents", "gemini", "vertex", "chat", "json", "ai", "llm", "rathinam"],
+    snippet:
+      "Rathinam AI Technology Intelligent Recruitment Assistant: a chat agent that talks to a recruiter and returns their hiring requirements as structured JSON.",
+    outcome: "A conversation in, a clean hiring requirement out.",
+    facts: [
+      { label: "Status", value: "Prototype" },
+      { label: "Stack", value: "Python, Gemini API, Vertex AI Agent Builder" },
+      { label: "Output", value: "Structured JSON" },
+    ],
+    sections: [
+      {
+        id: "overview",
+        heading: "What it is",
+        body: [
+          "RATIRA is a recruitment assistant for Rathinam. A recruiter describes who they need in plain language, and the agent asks for what is missing and returns the requirements as structured JSON.",
+        ],
+      },
+      {
+        id: "flow",
+        heading: "How a conversation flows",
+        body: ["The agent keeps asking until the spec is complete, then hands over data a hiring system can use."],
+        flow: ["Recruiter describes the role", "Agent asks follow-ups", "Requirements extracted", "Structured JSON"],
+      },
+      {
+        id: "next",
+        heading: "Where it's at",
+        body: ["It runs as a local prototype on the Gemini API, with Vertex AI Agent Builder as the target platform."],
+      },
+    ],
+    cta: "View project",
+    links: [],
+  },
+  {
+    slug: "data-in-answers-out",
+    name: "Data In, Answers Out",
+    title: "Data In, Answers Out — ask a graph questions about your CSV",
+    category: "AI and data",
+    color: "yellow",
+    status: "Hackathon build",
+    badge: "RISE@RST 5",
+    tags: ["Kafka", "Neo4j", "CSV", "Chatbot"],
+    keywords: ["csv", "kafka", "neo4j", "graph", "chatbot", "streaming", "pipeline", "data", "hackathon", "rise", "rst", "ai", "database"],
+    snippet:
+      "A team hackathon build: CSV data streams through Kafka into a Neo4j graph, and a chatbot answers questions over it.",
+    outcome: "Raw CSV rows in, plain-language answers out, with a graph in the middle.",
+    facts: [
+      { label: "Built at", value: "RISE@RST 5" },
+      { label: "Stack", value: "Kafka, Neo4j" },
+      { label: "Type", value: "Team hackathon project" },
+    ],
+    sections: [
+      {
+        id: "flow",
+        heading: "How the data moves",
+        body: ["The pipeline turns flat files into something a chatbot can reason over."],
+        flow: ["CSV", "Kafka stream", "Neo4j graph", "Chatbot"],
+      },
+      {
+        id: "why",
+        heading: "Why a graph",
+        body: [
+          "Rows in a CSV hide the relationships between them. Loading them into Neo4j makes those relationships queryable, so the chatbot can answer questions that span several records.",
+        ],
+      },
+    ],
+    cta: "View project",
+    links: [{ label: "Code", href: "https://github.com/Pravin292/RISE-RST---5" }],
+  },
+  {
+    slug: "rgu-exam-dispatch",
+    name: "RGU Exam Dispatch",
+    title: "RGU Exam Dispatch — exam credentials to every candidate, on schedule",
+    category: "Systems",
+    color: "red",
+    status: "In development",
+    tags: ["Automation", "Scheduling", "Institutional systems", "Case study"],
+    keywords: ["exam", "examination", "dispatch", "credentials", "scheduling", "automation", "university", "rgu", "semester", "system", "platform"],
+    snippet:
+      "The Examination Automation & Dispatch Management System: a platform that sends semester exam credentials and manages scheduling for RGU, tested on a 113-candidate cohort.",
+    outcome: "Semester exam credential dispatch and scheduling, validated against a real cohort of 113 candidates.",
+    facts: [
+      { label: "Status", value: "In development" },
+      { label: "Scope", value: "Credential dispatch and scheduling" },
+      { label: "Validated on", value: "113 candidates" },
+    ],
+    sections: [
+      {
+        id: "overview",
+        heading: "What it is",
+        body: [
+          "A platform for the semester exam cycle at RGU. It dispatches exam credentials to candidates and handles scheduling, replacing a manual process that is easy to get wrong.",
+        ],
+      },
+      {
+        id: "result",
+        heading: "Result",
+        body: [
+          "The system was validated against a 113-candidate cohort and documented in a technical case study, alongside a comparative study placing RGU next to VIT, SRM and Amrita.",
+        ],
+      },
+    ],
+    cta: "View project",
     links: [],
   },
   {
@@ -241,6 +397,48 @@ export const projects: Project[] = [
     links: [],
   },
   {
+    slug: "last-runner",
+    name: "LAST RUNNER",
+    title: "LAST RUNNER — multiplayer parkour survival in a city that builds itself",
+    category: "Games",
+    color: "red",
+    status: "In development",
+    tags: ["Unity", "Blender", "Procedural generation", "Multiplayer"],
+    keywords: ["game", "games", "parkour", "survival", "multiplayer", "unity", "blender", "procedural", "city", "biome", "gamedev", "3d", "runner", "crimson"],
+    snippet:
+      "A multiplayer parkour survival game in Unity and Blender, with a procedural generator that turns a prompt and a map into a playable city.",
+    outcome: "A parkour survival game where the world is generated, not hand-placed.",
+    facts: [
+      { label: "Status", value: "In development" },
+      { label: "Stack", value: "Unity, Blender" },
+      { label: "Focus", value: "Procedural worlds, multiplayer" },
+    ],
+    sections: [
+      {
+        id: "overview",
+        heading: "What it is",
+        body: [
+          "LAST RUNNER is a multiplayer parkour survival game. Players move across rooftops and streets while surviving, so the shape of the world matters as much as the movement.",
+        ],
+      },
+      {
+        id: "world",
+        heading: "A world that generates itself",
+        body: [
+          "A procedural module takes a prompt and a map as input and produces a city to run through. The plan then grows past the city into biomes: snow, desert, jungle, lakes and islands.",
+        ],
+        flow: ["Prompt and map", "City generator", "Biomes", "Playable world"],
+      },
+      {
+        id: "next",
+        heading: "Where it's at",
+        body: ["Built in stages, starting with a working city before anything else gets added."],
+      },
+    ],
+    cta: "View project",
+    links: [],
+  },
+  {
     slug: "the-knight",
     name: "The Knight",
     title: "The Knight — a 2D platformer where the jump feels right",
@@ -274,6 +472,42 @@ export const projects: Project[] = [
     cta: "Watch gameplay",
     links: [],
   },
+  {
+    slug: "tedx-website",
+    name: "TEDx event website",
+    title: "TEDx event website — cinematic, and deliberately unfinished",
+    category: "Web",
+    color: "red",
+    status: "In development",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    keywords: ["tedx", "ted", "website", "web", "event", "nextjs", "next.js", "react", "design", "animation", "framer", "frontend"],
+    snippet:
+      "A cinematic black, white and red event site whose signature idea is an unfinished-draft look, built with Next.js and Framer Motion.",
+    outcome: "An event site that treats its own rough edges as the design.",
+    facts: [
+      { label: "Status", value: "In development" },
+      { label: "Stack", value: "Next.js, TypeScript, Tailwind CSS, Framer Motion" },
+      { label: "Look", value: "Black, white and red, cinematic" },
+    ],
+    sections: [
+      {
+        id: "overview",
+        heading: "What it is",
+        body: [
+          "A website for a TEDx event, aimed at the level of award-winning event sites. It runs on a written design system covering tokens, animation, component structure and accessibility.",
+        ],
+      },
+      {
+        id: "idea",
+        heading: "The unfinished draft",
+        body: [
+          "Its signature move is an unfinished-draft concept: the page looks like an idea still being worked out, which suits an event about ideas worth spreading.",
+        ],
+      },
+    ],
+    cta: "View project",
+    links: [],
+  },
 ];
 
 export type Milestone = {
@@ -293,7 +527,8 @@ export const journey: Milestone[] = [
   { id: "tedx", when: "Community", title: "Moderator at TEDxRTC", detail: "Kept the conversation alive between speakers and audience.", kind: "experience", photo: "/images/tedx.jpg" },
   { id: "ggj", when: "2026", title: "Global Game Jam 2026", detail: "A weekend of building games at the Kerala site.", kind: "project", photo: "/images/ggj-2026.jpg" },
   { id: "sih26", when: "May 2026", title: "Best Performing Team", detail: "SIH 2026 IDE Bootcamp, Thiagarajar College of Engineering, Madurai.", kind: "win", photo: "/images/sih-2026-win.jpg" },
-  { id: "now", when: "Now", title: "Building in public", detail: "Aphelion AI and a game-dev community for student builders.", kind: "project" },
+  { id: "lead", when: "Nov 2026", title: "Taking the lead", detail: "Vice President of Craft at S4S, tech lead of the AWS club, and COO at Genrise Tech.", kind: "experience" },
+  { id: "now", when: "Now", title: "Building in public", detail: "Aphelion AI, LAST RUNNER, and teaching a Full Stack + AI path to student builders.", kind: "project" },
 ];
 
 export type SkillNote = { id: string; title: string; color: BrandColor | "white"; items: string[] };
@@ -301,15 +536,15 @@ export type SkillNote = { id: string; title: string; color: BrandColor | "white"
 export const skills: SkillNote[] = [
   { id: "ai", title: "AI & machine learning", color: "blue", items: ["RAG", "LLM integration", "Intent classification", "Vector search", "Data processing"] },
   { id: "lang", title: "Languages", color: "yellow", items: ["Python", "Java", "JavaScript", "TypeScript", "C#"] },
-  { id: "web", title: "Web & full-stack", color: "green", items: ["React", "Node.js", "Express", "FastAPI", "Tailwind CSS"] },
-  { id: "infra", title: "Data & infra", color: "white", items: ["ChromaDB", "Redis", "Docker", "Git & GitHub", "REST APIs"] },
+  { id: "web", title: "Web & full-stack", color: "green", items: ["React", "Next.js", "Node.js", "Express", "FastAPI", "Tailwind CSS"] },
+  { id: "infra", title: "Data & infra", color: "white", items: ["ChromaDB", "Neo4j", "Kafka", "Redis", "Docker", "Git & GitHub", "REST APIs"] },
   { id: "xr", title: "Immersive & games", color: "red", items: ["Unity", "AR / VR", "Blender", "3D scanning", "Vuforia", "ARCore / ARKit"] },
-  { id: "next", title: "Currently levelling up", color: "yellow", items: ["AI agents", "Computer vision", "Shaders"] },
+  { id: "next", title: "Currently levelling up", color: "yellow", items: ["AI agents", "AWS & cloud", "Computer vision", "Shaders"] },
 ];
 
 export const techTicker = [
-  "Python", "TypeScript", "JavaScript", "Java", "C#", "React", "Node.js", "FastAPI",
-  "ChromaDB", "Redis", "Docker", "Unity", "Blender", "ARCore", "Vuforia",
+  "Python", "TypeScript", "JavaScript", "Java", "C#", "React", "Next.js", "Node.js", "FastAPI",
+  "ChromaDB", "Neo4j", "Kafka", "Redis", "Docker", "Unity", "Blender", "ARCore", "Vuforia",
 ];
 
 export type Photo = { src: string; alt: string; caption: string; width: number; height: number; tag: string };
@@ -326,6 +561,11 @@ export const photos: Photo[] = [
 ];
 
 export const experience = [
+  { category: "Company", title: "COO at Genrise Tech", detail: "Custom websites, AI agents and automations for businesses, starting from the client's real problem. genrisetech.in" },
+  { category: "Leadership", title: "Vice President, Craft at S4S", detail: "Runs the technical division of Student for Student, a peer-learning club for projects, hackathon training and getting students industry-ready (2026)." },
+  { category: "Community", title: "Tech lead of the AWS club at RGU", detail: "Introducing students to the cloud with live demos." },
+  { category: "Teaching", title: "Full Stack + AI learning path", detail: "Teaching a six-month track from HTML and CSS through React, Node and PostgreSQL to AI, in interactive sessions." },
+  { category: "Workshop", title: "Prompt engineering for students", detail: "A half-day, hands-on session for students who use AI every day and want to understand what it is doing." },
   { category: "Community", title: "Moderator at TEDxRTC", detail: "Keeping the conversation alive between speakers and audience." },
   { category: "Hackathons", title: "Technical contributor on hackathon teams", detail: "Prototype, pitch, ship — against the clock. 10+ events." },
   { category: "Game jam", title: "Global Game Jam 2026, Kerala", detail: "A weekend of building games with a team." },
@@ -340,7 +580,8 @@ export const peopleAlsoAsk: Faq[] = [
   { q: "Has Kaiuf won any hackathons?", a: "Yes. Best Performing Team at the SIH 2026 IDE Bootcamp (Thiagarajar College of Engineering, Madurai, May 2026), and national finalist at Smart India Hackathon 2025 with Seismora. 10+ hackathons in total." },
   { q: "How did the RGU assistant stop giving wrong answers?", a: "Short acronyms were matching the wrong documents in pure vector search. Kaiuf added an exact-match router ahead of retrieval and blended keyword search (Fuse.js) with ChromaDB, plus an honest fallback when confidence is low.", action: "rgu" },
   { q: "What does Kaiuf use to build games and XR?", a: "Unity and C#, Blender, AR/VR with Vuforia and ARCore/ARKit, and 3D scanning. Also: Global Game Jam 2026 in Kerala.", action: "skills" },
-  { q: "How do I work with Kaiuf?", a: "Open the compose window and say hi. Internships, freelance projects and hackathon teams are all good reasons.", action: "compose" },
+  { q: "What does Kaiuf lead?", a: "He is COO at Genrise Tech, Vice President of Craft (the technical division) at the S4S student club, and tech lead of the AWS club at RGU. He also teaches a six-month Full Stack + AI learning path to students." },
+  { q: "How do I work with Kaiuf?", a: "Open the compose window and say hi. Internships, freelance projects and hackathon teams are all good reasons. For business websites, AI agents and automations, he also works through Genrise Tech (genrisetech.in).", action: "compose" },
 ];
 
 export const heroQueries = [
@@ -359,6 +600,9 @@ export const suggestions = [
   "kaiuf games and 3d",
   "kaiuf resume",
   "kaiuf rag assistant",
+  "kaiuf genrise tech",
+  "kaiuf leadership",
+  "kaiuf last runner",
   "kaiuf photos",
   "kaiuf journey",
   "kaiuf skills",
@@ -369,6 +613,8 @@ export const suggestions = [
 ];
 
 export const relatedSearches = [
+  "kaiuf genrise tech",
+  "kaiuf last runner",
   "kaiuf rag assistant",
   "kaiuf sih 2026",
   "kaiuf unity games",

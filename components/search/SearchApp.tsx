@@ -297,7 +297,7 @@ function Hero({
         </motion.div>
 
         <motion.p initial={{ opacity: 0 }} animate={drop ? { opacity: 1 } : {}} transition={{ delay: 0.5, duration: 0.4 }} className="mt-8 max-w-[52ch] text-center text-[14px] text-on-surface-variant">
-          CSE (AI &amp; ML) student who builds RAG assistants, AR experiences and games.{" "}
+          CSE (AI &amp; ML) student and COO at Genrise Tech who builds RAG assistants, AR experiences and games.{" "}
           <span className="hidden whitespace-nowrap [@media(pointer:fine)]:inline">
             Press <kbd className="rounded-xs border border-outline px-1.5 font-mono text-[12px]">/</kbd> to search.
           </span>

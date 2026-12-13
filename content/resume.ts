@@ -3,7 +3,7 @@
 export const resume = {
   headline: "AI / ML Engineer in progress · Full-Stack · XR & Games",
   summary:
-    "Computer Science Engineering student specialising in AI & Machine Learning (CGPA 9.04) who learns by building. Experienced in retrieval-augmented generation, full-stack development and immersive tech; SIH 2025 national finalist, Best Performing Team at the SIH 2026 IDE Bootcamp, and a veteran of 10+ hackathons.",
+    "Computer Science Engineering student specialising in AI & Machine Learning (CGPA 9.04) who learns by building. COO at Genrise Tech and Vice President of Craft at S4S, with experience in retrieval-augmented generation, full-stack development and immersive tech; SIH 2025 national finalist, Best Performing Team at the SIH 2026 IDE Bootcamp, and a veteran of 10+ hackathons.",
   // TODO: phone number. Null hides it.
   phone: null as string | null,
   education: {
@@ -63,7 +63,11 @@ export const resume = {
     { title: "10+ hackathons", detail: "Prototyping and pitching under tight deadlines", color: "#ea4335" },
   ],
   leadership: [
-    { title: "Moderator, TEDxRTC", detail: "Moderated sessions and coordinated speaker–audience conversation" },
+    { title: "COO, Genrise Tech", detail: "Custom websites, AI agents and automations for businesses" },
+    { title: "Vice President, Craft — S4S", detail: "Leads the technical division of a student club (2026)" },
+    { title: "Tech lead, AWS club at RGU", detail: "Cloud demos and learning for students" },
+    { title: "Moderator, TEDxRTC", detail: "Moderated speaker–audience conversation" },
+    { title: "Instructor, Full Stack + AI path", detail: "Teaches a six-month track from HTML to AI" },
     { title: "Founder (in progress)", detail: "Game-development community for student builders" },
   ],
   skills: [
